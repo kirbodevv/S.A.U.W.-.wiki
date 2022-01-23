@@ -26,6 +26,6 @@
 
 Кроме `ITEM` есть еще 3 типа предметов
 
-* [INSTRUMENT](instrument.md)
-* [BLOCK_ITEM](block_item.md)
-* [FOOD](food.md)
+* [INSTRUMENT](Instrument.md)
+* [BLOCK_ITEM](Block-item.md)
+* [FOOD](Food.md)
