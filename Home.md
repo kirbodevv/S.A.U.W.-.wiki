@@ -1,4 +1,4 @@
 Welcome to the S.A.U.W. modding wiki
 
-* [RU](ru/Home-ru)
+* [RU](Home-ru)
 * [EN]()
