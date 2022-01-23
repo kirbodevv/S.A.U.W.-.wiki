@@ -1,3 +1,4 @@
-Welcome to the S.A.U.W.- wiki!
+Welcome to the S.A.U.W. modding wiki
 
-??
+[RU]()
+[EN]()
