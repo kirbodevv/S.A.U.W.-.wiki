@@ -1,3 +1,4 @@
-* [Home](https://github.com/KirboGames/S.A.U.W.-/wiki)
+* [Home RU](Home-ru)
+* [~~Home EN~~](Home-en) - **unavailable**
 
 
