@@ -1,14 +1,10 @@
 # F.A.Q. Ru
 
-<a name="1"></a>
+## Вылет
 
-* Q: _Что делать если игра вылетает?_
-* A: Писать [сюда](https://github.com/KirboGames/S.A.U.W.-/issues/new/choose)
+Писать [сюда](https://github.com/KirboGames/S.A.U.W.-/issues/new/choose)
 
-<a name="2"></a>
-
-* Q: _Как скачать игру?_
-* A:
+## Установка
 
 Android:
 
