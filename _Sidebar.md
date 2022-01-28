@@ -1,5 +1,3 @@
-S.A.U.W.
-
 ## Ru
 
 * [Home](Home)
